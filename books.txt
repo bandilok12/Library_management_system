@@ -1,0 +1,3 @@
+102|Data Science Basics|David Miller
+101|Python Programming|John Smith
+103|Machine Learning|Andrew Ng
